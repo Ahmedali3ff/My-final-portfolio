@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
 
 // Basic rate-limit store (in-memory, resets on cold start)
 const requestCounts = new Map<string, { count: number; resetAt: number }>();
@@ -49,6 +48,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Server configuration error." }, { status: 500 });
     }
 
+    const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
       from: "Ahmed Ali Portfolio <onboarding@resend.dev>",
       to: [toEmail],
