@@ -17,8 +17,8 @@ export const metadata: Metadata = {
     "USAII",
     "GenShield",
   ],
-  authors: [{ name: "Ahmed Ali Abd El-Latif Elwekil" }],
-  creator: "Ahmed Ali Abd El-Latif Elwekil",
+  authors: [{ name: "Ahmed Ali" }],
+  creator: "Ahmed Ali",
   openGraph: {
     type: "website",
     locale: "en_US",
