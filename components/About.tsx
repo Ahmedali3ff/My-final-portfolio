@@ -5,7 +5,7 @@ import { FiCpu, FiCode, FiAward, FiBriefcase } from "react-icons/fi";
 const stats = [
   { icon: <FiCpu size={20} />, label: "AI & ML Focus", value: "Core" },
   { icon: <FiCode size={20} />, label: "Featured Projects", value: "2+" },
-  { icon: <FiAward size={20} />, label: "Certificates", value: "15+" },
+  { icon: <FiAward size={20} />, label: "Verified certificates", value: "3" },
   { icon: <FiBriefcase size={20} />, label: "Internships", value: "2" },
 ];
 
