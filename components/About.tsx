@@ -58,12 +58,13 @@ export default function About() {
               technology accessible and impactful.
             </p>
             <p>
-              Selected for{" "}
+              Accepted to{" "}
               <span className="text-accent font-medium">
-                The Knowledge Society (TKS) 2026–2027
+                The Knowledge Society (TKS) in July 2026
               </span>
-              , a global program for ambitious young innovators whose alumni
-              have interned at NASA, Neuralink, and OpenAI.
+              ; enrollment was not taken up. TKS is a global program for
+              ambitious young innovators whose alumni have interned at NASA,
+              Neuralink, and OpenAI.
             </p>
           </div>
 
