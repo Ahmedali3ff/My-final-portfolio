@@ -70,13 +70,13 @@ export default function Hero() {
             className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white"
             style={{ animationDelay: "0.1s" }}
           >
-            Ahmed Ali
+            Ahmed
           </span>
           <span
             className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-gradient mt-1"
             style={{ animationDelay: "0.2s" }}
           >
-            Elwekil
+            Ali
           </span>
         </h1>
 
