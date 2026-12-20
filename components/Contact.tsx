@@ -3,7 +3,6 @@ import { useState, useRef, useEffect } from "react";
 import {
   FiGithub, FiLinkedin, FiMail, FiSend, FiUser, FiMessageSquare,
 } from "react-icons/fi";
-import { FaWhatsapp } from "react-icons/fa";
 
 type FormState = "idle" | "loading" | "success" | "error";
 
@@ -65,7 +64,6 @@ export default function Contact() {
     { icon: <FiGithub size={18} />, href: "https://github.com/Ahmedali3ff", label: "GitHub" },
     { icon: <FiLinkedin size={18} />, href: "https://www.linkedin.com/in/ahmed-ali-160928328/", label: "LinkedIn" },
     { icon: <FiMail size={18} />, href: "mailto:ahmedalwekil467@gmail.com", label: "Email" },
-    { icon: <FaWhatsapp size={18} />, href: "https://wa.me/201013469945", label: "WhatsApp" },
   ];
 
   return (
