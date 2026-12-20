@@ -188,8 +188,8 @@ export const achievements = [
     id: "tks",
     icon: "star",
     title: "The Knowledge Society (TKS)",
-    subtitle: "Accepted — 2026–2027 Cohort",
-    desc: "Selected to join TKS, a global program for ambitious young innovators. Alumni include NASA, Neuralink, and OpenAI interns.",
+    subtitle: "Accepted July 2026 — Not Enrolled",
+    desc: "Offered a place on the TKS Virtual program in July 2026. Enrollment was not completed, so no place was taken up.",
     color: "green",
   },
   {
