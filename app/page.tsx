@@ -11,7 +11,7 @@ export default function Home() {
       <svg width="22" height="22" viewBox="0 0 100 100"><path d="M4 5 L97 50 L4 95 Z" fill="#F5F2EC"/></svg>
       <span className="wm">AI <b>PLAYER</b></span>
     </div>
-    <div className="links"><a className="on" href="#">Work</a><a href="#">Projects</a><a href="#">Certificates</a><a href="#">About</a><a href="#">Contact</a></div>
+    <div className="links"><a className="on" href="#work">Work</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a></div>
   </nav>
 
   <div className="hero">
@@ -21,8 +21,8 @@ export default function Home() {
       <p className="sub2 mask"><span>Machine learning, built and explained.</span></p>
       <p className="lede">I build tabular ML systems and record the work in public as Deep code. Most of what I care about is the part after training: leakage, splits, and whether a number survives a reviewer.</p>
       <div className="cta">
-        <a className="btn" href="#">See the work <span className="arw">↓</span></a>
-        <a className="btn ghost" href="#">Download CV</a>
+        <a className="btn" href="#projects">See the work <span className="arw">↓</span></a>
+        <a className="btn ghost" href="/Ahmed_Ali_CV.pdf" download>Download CV</a>
       </div>
     </div>
     <div className="stage">
@@ -43,7 +43,7 @@ export default function Home() {
   </div>
 
 
-  <div className="pin"><div className="scene">
+  <div className="pin" id="work"><div className="scene">
     <div className="in">
       <div className="cap">SCROLL SCENE · 02 / 04 — THE SPLIT</div>
       <div className="state">75.61<span className="u">%</span></div>
@@ -57,7 +57,7 @@ export default function Home() {
     </div>
   </div></div>
 
-  <section>
+  <section id="projects">
     <div className="shead"><span className="n">02</span><span className="t">Projects</span><span className="r">Four · every frame is live</span></div>
     <div className="pgrid">
 
@@ -137,7 +137,7 @@ export default function Home() {
     </div>
   </section>
 
-  <section>
+  <section id="certificates">
     <div className="shead"><span className="n">03</span><span className="t">Certificates</span><span className="r">Verify links live</span></div>
     <div className="certs">
       <div className="cert"><span className="nm">Probability for AI</span><span className="is">Stanford · PAI</span><span className="vf"><b>pai.stanford.edu</b> / d9oqf2</span></div>
@@ -148,7 +148,7 @@ export default function Home() {
     <div className="cert" style={{marginTop:16}}><span className="nm">GenShield - IEEE IC-SIT 2026, top ten</span><span className="is">Recognition</span><span className="vf"><b>Paper</b> / no public repository</span></div>
   </section>
 
-  <section>
+  <section id="about">
     <div className="shead"><span className="n">04</span><span className="t">About</span><span className="r">Damanhur, EG</span></div>
     <div className="about">
       <div>
@@ -163,7 +163,7 @@ export default function Home() {
     </div>
   </section>
 
-  <div className="close">
+  <div className="close" id="contact">
     <div className="ck"><b>05</b><span>CONTACT</span></div>
     <h2 className="mask"><span>Get in touch</span></h2>
     <div className="cgrid">
@@ -176,7 +176,7 @@ export default function Home() {
         <a className="route" href="https://www.linkedin.com/in/ahmed-ali-160928328"><span className="rk">LINKEDIN</span><span className="rv">ahmed-ali</span><span className="ra">↗</span></a>
         <a className="route" href="https://www.youtube.com/@Deepcode2"><span className="rk">YOUTUBE</span><span className="rv">Deep code — 38 lessons</span><span className="ra">↗</span></a>
         <a className="route" href="https://www.kaggle.com/ahmedali233"><span className="rk">KAGGLE</span><span className="rv">Ahmed Ali233</span><span className="ra">↗</span></a>
-        <a className="route" href="#"><span className="rk">CV</span><span className="rv">One page, PDF</span><span className="ra">↓</span></a>
+        <a className="route" href="/Ahmed_Ali_CV.pdf" download><span className="rk">CV</span><span className="rv">One page, PDF</span><span className="ra">↓</span></a>
       </div>
     </div>
     <div className="foot"><span><b>AIPLAYER.WORK</b></span><span>© 2026</span></div>

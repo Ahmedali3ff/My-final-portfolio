@@ -276,3 +276,5 @@ section{padding:64px 0}
   .js .rv,.js .mask>span{transition:none;opacity:1;transform:none}
   .pin{height:auto}.pin .scene{position:static;height:auto}
 }
+/* anchor targets sit clear of the fixed nav bar */
+section[id],div[id]{scroll-margin-top:104px}
