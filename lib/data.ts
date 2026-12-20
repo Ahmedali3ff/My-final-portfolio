@@ -29,6 +29,13 @@ export const certificates = [
     verifyUrl: "https://www.coursera.org/verify/L1TMPSQNLN6I",
     category: "ML",
   },
+];
+
+// Credentials Ahmed holds but that are deliberately kept out of the public grid:
+// none of them has an accessible public verification page or certificate image, so
+// showing them as cards would be an unverifiable claim. Move one up into
+// `certificates` once a real certificate file and verify link exist for it.
+export const pendingCertificates = [
   {
     id: "ibm-ml-python",
     title: "Machine Learning with Python",
