@@ -8,7 +8,6 @@ import {
   FiArrowRight,
   FiDownload,
 } from "react-icons/fi";
-import { FaWhatsapp } from "react-icons/fa";
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -34,11 +33,6 @@ export default function Hero() {
       icon: <FiMail size={18} />,
       href: "mailto:ahmedalwekil467@gmail.com",
       label: "Email",
-    },
-    {
-      icon: <FaWhatsapp size={18} />,
-      href: "https://wa.me/201013469945",
-      label: "WhatsApp",
     },
   ];
 

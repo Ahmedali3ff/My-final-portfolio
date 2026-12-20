@@ -1,11 +1,9 @@
 import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
-import { FaWhatsapp } from "react-icons/fa";
 
 const socials = [
   { icon: <FiGithub size={17} />, href: "https://github.com/Ahmedali3ff", label: "GitHub" },
   { icon: <FiLinkedin size={17} />, href: "https://www.linkedin.com/in/ahmed-ali-160928328/", label: "LinkedIn" },
   { icon: <FiMail size={17} />, href: "mailto:ahmedalwekil467@gmail.com", label: "Email" },
-  { icon: <FaWhatsapp size={17} />, href: "https://wa.me/201013469945", label: "WhatsApp" },
 ];
 
 export default function Footer() {

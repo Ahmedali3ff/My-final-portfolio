@@ -1,5 +1,42 @@
 export const certificates = [
   {
+    id: "stanford-probability-ai",
+    title: "Probability for AI",
+    organization: "Stanford University",
+    date: "Dec 18, 2026",
+    image: "/certificates/stanford-probability-ai.jpg",
+    badge: "Certificate of Completion",
+    verifyUrl: "https://pai.stanford.edu/pai1/certificate/d9oqf2",
+    category: "AI",
+  },
+  {
+    id: "cs50x",
+    title: "CS50x: Introduction to Computer Science",
+    organization: "Harvard University / CS50",
+    date: "Sep 2026",
+    image: "/certificates/cs50x.jpg",
+    badge: "Certificate of Completion",
+    verifyUrl: "https://cs50.harvard.edu/certificates/20af12e4-5be0-4703-b487-0ee0272035f9",
+    category: "Programming",
+  },
+  {
+    id: "ibm-deep-learning-keras",
+    title: "Introduction to Deep Learning & Neural Networks with Keras",
+    organization: "IBM / Coursera",
+    date: "Oct 1, 2026",
+    image: "/certificates/ibm-deep-learning-keras.jpg",
+    badge: "Course Certificate",
+    verifyUrl: "https://www.coursera.org/verify/L1TMPSQNLN6I",
+    category: "ML",
+  },
+];
+
+// Credentials Ahmed holds but that are deliberately kept out of the public grid:
+// none of them has an accessible public verification page or certificate image, so
+// showing them as cards would be an unverifiable claim. Move one up into
+// `certificates` once a real certificate file and verify link exist for it.
+export const pendingCertificates = [
+  {
     id: "ibm-ml-python",
     title: "Machine Learning with Python",
     organization: "IBM / Coursera",
@@ -151,8 +188,8 @@ export const achievements = [
     id: "tks",
     icon: "star",
     title: "The Knowledge Society (TKS)",
-    subtitle: "Accepted — 2026–2027 Cohort",
-    desc: "Selected to join TKS, a global program for ambitious young innovators. Alumni include NASA, Neuralink, and OpenAI interns.",
+    subtitle: "Accepted July 2026 — Not Enrolled",
+    desc: "Offered a place on the TKS Virtual program in July 2026. Enrollment was not completed, so no place was taken up.",
     color: "green",
   },
   {
