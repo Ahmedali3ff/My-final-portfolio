@@ -1,5 +1,7 @@
 import "./site.css";
 import Reveal from "@/components/ap/Reveal";
+import { achievements, certificates, pendingCertificates } from "@/lib/data";
+import { experiences } from "@/lib/experience";
 
 export default function Home() {
   return (
@@ -11,7 +13,7 @@ export default function Home() {
       <svg width="22" height="22" viewBox="0 0 100 100"><path d="M4 5 L97 50 L4 95 Z" fill="#F5F2EC"/></svg>
       <span className="wm">AI <b>PLAYER</b></span>
     </div>
-    <div className="links"><a className="on" href="#work">Work</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div className="links"><a className="on" href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a></div>
   </nav>
 
   <div className="hero">
@@ -137,19 +139,66 @@ export default function Home() {
     </div>
   </section>
 
-  <section id="certificates">
-    <div className="shead"><span className="n">03</span><span className="t">Certificates</span><span className="r">Verify links live</span></div>
-    <div className="certs">
-      <div className="cert"><span className="nm">Probability for AI</span><span className="is">Stanford · PAI</span><span className="vf"><b>pai.stanford.edu</b> / d9oqf2</span></div>
-      <div className="cert"><span className="nm">CS50x — Computer Science</span><span className="is">Harvard · edX</span><span className="vf"><b>cs50.harvard.edu</b> / 20af12e4</span></div>
-      <div className="cert"><span className="nm">Machine Learning with Python</span><span className="is">IBM · Coursera</span><span className="vf"><b>coursera.org</b> / L1TMPSQNLN6I</span></div>
+  <section id="experience">
+    <div className="shead"><span className="n">03</span><span className="t">Experience</span><span className="r">Internships</span></div>
+    <div className="xp">
+      {experiences.map((x) => (
+        <div className="item" key={x.id}>
+          <div>
+            <div className="when">{x.period}</div>
+            <div className="when" style={{ marginTop: 6 }}>{x.location}</div>
+          </div>
+          <div>
+            <div className="role">{x.role}</div>
+            <div className="org">{x.company} · {x.type}</div>
+            <ul>
+              {x.bullets.map((b) => <li key={b}>{b}</li>)}
+            </ul>
+            <div className="tags">
+              {x.tags.map((t) => <span className="tag" key={t}>{t}</span>)}
+            </div>
+          </div>
+        </div>
+      ))}
     </div>
-    <div className="note">Only certificates with a public verification page are listed.</div>
-    <div className="cert" style={{marginTop:16}}><span className="nm">GenShield - IEEE IC-SIT 2026, top ten</span><span className="is">Recognition</span><span className="vf"><b>Paper</b> / no public repository</span></div>
+  </section>
+
+  <section id="certificates">
+    <div className="shead"><span className="n">04</span><span className="t">Certificates</span><span className="r">{certificates.length + pendingCertificates.length} shown · verify links where they exist</span></div>
+    <div className="gal">
+      {[...certificates, ...pendingCertificates].map((c) => (
+        <div className="g" key={c.id}>
+          <img src={c.image} alt={`${c.title} certificate`} loading="lazy" />
+          <div className="gm">
+            <div className="gn">{c.title}</div>
+            <div className="gi">{c.organization} · {c.date}</div>
+            {"verifyUrl" in c && c.verifyUrl ? (
+              <a className="vf" href={c.verifyUrl} target="_blank" rel="noreferrer">Verify ↗</a>
+            ) : (
+              <div className="novf">No public verification page</div>
+            )}
+          </div>
+        </div>
+      ))}
+    </div>
+    <div className="note">Every card is a certificate he actually holds. Where a public verification page exists it is linked; where none exists the card says so rather than linking a guess.</div>
+  </section>
+
+  <section id="achievements">
+    <div className="shead"><span className="n">05</span><span className="t">Achievements</span><span className="r">Recognition</span></div>
+    <div className="ach">
+      {achievements.map((a) => (
+        <div className="a" key={a.id}>
+          <div className="at">{a.title}</div>
+          <div className="as">{a.subtitle}</div>
+          <div className="ad">{a.desc}</div>
+        </div>
+      ))}
+    </div>
   </section>
 
   <section id="about">
-    <div className="shead"><span className="n">04</span><span className="t">About</span><span className="r">Damanhur, EG</span></div>
+    <div className="shead"><span className="n">06</span><span className="t">About</span><span className="r">Damanhur, EG</span></div>
     <div className="about">
       <div>
         <p>I&apos;m 16, self-taught, and I&apos;d rather ship a model and explain it than collect another tutorial badge.</p>
@@ -164,7 +213,7 @@ export default function Home() {
   </section>
 
   <div className="close" id="contact">
-    <div className="ck"><b>05</b><span>CONTACT</span></div>
+    <div className="ck"><b>07</b><span>CONTACT</span></div>
     <h2 className="mask"><span>Get in touch</span></h2>
     <div className="cgrid">
       <div>
