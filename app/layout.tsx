@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ahmed Ali. Dev — AI & Machine Learning Developer",
+  title: "Ahmed Ali · AI Player — Machine Learning Engineer",
   description:
-    "Ahmed Ali is an AI and Machine Learning Developer focused on Python, intelligent systems, machine learning, and practical AI applications.",
+    "Ahmed Ali is a machine learning engineer. AI Player is where the work lives: tabular ML systems, the decisions behind them, and the numbers that survived review.",
   keywords: [
     "Ahmed Ali",
+    "AI Player",
     "AI Developer",
     "Machine Learning",
     "Python",
@@ -22,16 +23,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Ahmed Ali. Dev — AI & Machine Learning Developer",
+    title: "Ahmed Ali · AI Player — Machine Learning Engineer",
     description:
-      "Ahmed Ali is an AI and Machine Learning Developer focused on Python, intelligent systems, machine learning, and practical AI applications.",
-    siteName: "Ahmed Ali. Dev",
+      "Ahmed Ali is a machine learning engineer. AI Player is where the work lives: tabular ML systems, the decisions behind them, and the numbers that survived review.",
+    siteName: "AI Player",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ahmed Ali. Dev — AI & Machine Learning Developer",
+    title: "Ahmed Ali · AI Player — Machine Learning Engineer",
     description:
-      "Ahmed Ali is an AI and Machine Learning Developer focused on Python, intelligent systems, machine learning, and practical AI applications.",
+      "Ahmed Ali is a machine learning engineer. AI Player is where the work lives: tabular ML systems, the decisions behind them, and the numbers that survived review.",
   },
   robots: {
     index: true,

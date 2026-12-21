@@ -1,0 +1,28 @@
+.cs{padding:64px 0 0}
+.cs .k{display:flex;align-items:baseline;gap:14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--dim)}
+.cs .k b{color:var(--acc);font-weight:500}
+.cs h1{margin-top:26px;font-size:76px;line-height:.98;letter-spacing:-.048em;font-weight:600;max-width:19ch}
+.cs .sub{margin-top:26px;font-size:19px;line-height:1.55;color:var(--fg2);max-width:62ch}
+.meta{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.meta div{padding:22px 0 26px;border-right:1px solid var(--rule)}
+.meta div:last-child{border-right:0}
+.meta span{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.18em;color:var(--dim)}
+.meta b{display:block;margin-top:10px;font-size:15px;font-weight:500;letter-spacing:-.01em}
+.figure{margin-top:56px;border:1px solid var(--rule2);background:#0F0F12;padding:22px}
+.figure img{width:100%;display:block}
+.figure .cap{margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.16em;color:var(--dim);display:flex;justify-content:space-between}
+.body2{padding:56px 0;display:grid;grid-template-columns:230px 1fr;gap:56px;border-bottom:1px solid var(--rule)}
+.body2 .lbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:var(--dim);align-self:start}
+.body2 h2{font-size:33px;line-height:1.12;letter-spacing:-.03em;font-weight:600;max-width:24ch}
+.body2 p{margin-top:20px;font-size:15px;line-height:1.72;color:var(--fg2);max-width:64ch}
+.body2 p b{color:var(--fg);font-weight:600}
+.body2 ul{margin-top:22px;display:flex;flex-direction:column;gap:12px}
+.body2 li{display:flex;gap:14px;font-size:15px;line-height:1.6;color:var(--fg2)}
+.body2 li:before{content:"-";color:var(--acc);flex:none}
+.nums{margin-top:30px;border-top:1px solid var(--rule)}
+.nrow{display:grid;grid-template-columns:1fr 120px 120px 110px;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--dim)}
+.nrow.h{font-size:9px;letter-spacing:.18em}
+.nrow b{font-family:'Archivo',sans-serif;font-size:22px;font-weight:500;letter-spacing:-.02em;color:var(--fg);font-variant-numeric:tabular-nums}
+.nrow .neg{color:var(--acc)}
+.cslinks{display:flex;gap:26px;flex-wrap:wrap;margin-top:44px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em}
+.cslinks a{border-bottom:1px solid var(--rule2);padding-bottom:4px}
