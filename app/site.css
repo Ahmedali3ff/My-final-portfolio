@@ -290,4 +290,14 @@ section[id],div[id]{scroll-margin-top:104px}
   .stage{margin-top:8px}
   .certs{margin-top:18px}
   .shead{flex-wrap:wrap;gap:6px 12px}
+  .close{margin-top:56px;padding-top:44px}
+  .close .cgrid{grid-template-columns:1fr;gap:30px;margin-top:28px;padding-bottom:36px}
+  .mailbig{font-size:17px;word-break:break-word;overflow-wrap:anywhere}
+  .routes{gap:0}
+  .route{padding:14px 0}
+  .foot{flex-direction:column;align-items:flex-start;gap:8px;padding:18px 0 30px}
+  .scene .in{height:460px}
+  .scene .state{font-size:40px;top:96px}
+  .scene .prev{font-size:40px;top:150px}
+  .scene .note{top:206px;font-size:12px}
 }
