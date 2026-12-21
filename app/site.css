@@ -239,7 +239,10 @@ section[id],div[id]{scroll-margin-top:104px}
   .brand .sub{display:inline;margin-left:9px;padding-left:10px;font-size:8.5px;letter-spacing:.16em}
   .hero{grid-template-columns:1fr;gap:38px;padding:42px 0 46px}
   .eyebrow{font-size:8.5px;margin-bottom:16px;gap:7px}
-  h1{font-size:40px;letter-spacing:-.038em;max-width:13ch}
+  h1,h1.nm{font-size:40px;letter-spacing:-.038em;max-width:13ch;line-height:.92}
+  h2,h2.st{font-size:31px}
+  .card3d{max-width:100%}
+  .wrap{max-width:100%}
   .lede{margin-top:20px;font-size:14px;max-width:34ch}
   .cta{margin-top:26px;gap:12px}
   .btn{padding:13px 18px;font-size:12.5px}
