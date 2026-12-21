@@ -296,7 +296,8 @@ section[id],div[id]{scroll-margin-top:104px}
   .routes{gap:0}
   .route{padding:14px 0}
   .foot{flex-direction:column;align-items:flex-start;gap:8px;padding:18px 0 30px}
-  .scene .in{height:460px}
+  .scene{display:block}
+  .scene .in{display:block;width:100%;box-sizing:border-box;height:460px}
   .scene .state{font-size:40px;top:96px}
   .scene .prev{font-size:40px;top:150px}
   .scene .note{top:206px;font-size:12px}
