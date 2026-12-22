@@ -29,6 +29,16 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    // No mail provider configured: say so plainly instead of failing on send.
+    const apiKey = process.env.RESEND_API_KEY;
+    const toEmail = process.env.RESEND_TO_EMAIL;
+    if (!apiKey || !toEmail) {
+      return NextResponse.json(
+        { error: "email_unavailable", email: "ahmedalwekil467@gmail.com" },
+        { status: 503 }
+      );
+    }
+
     const body = await req.json();
     const { name, email, message } = body;
 
@@ -42,13 +52,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Invalid input." }, { status: 400 });
     }
 
-    const toEmail = process.env.RESEND_TO_EMAIL;
-    if (!toEmail) {
-      console.error("RESEND_TO_EMAIL is not set");
-      return NextResponse.json({ error: "Server configuration error." }, { status: 500 });
-    }
-
-    const resend = new Resend(process.env.RESEND_API_KEY);
+    const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: "Ahmed Ali Portfolio <onboarding@resend.dev>",
       to: [toEmail],

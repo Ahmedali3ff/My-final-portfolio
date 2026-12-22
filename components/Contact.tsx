@@ -4,7 +4,7 @@ import {
   FiGithub, FiLinkedin, FiMail, FiSend, FiUser, FiMessageSquare,
 } from "react-icons/fi";
 
-type FormState = "idle" | "loading" | "success" | "error";
+type FormState = "idle" | "loading" | "success" | "error" | "offline";
 
 export default function Contact() {
   const [name, setName] = useState("");
@@ -52,6 +52,8 @@ export default function Contact() {
       if (res.ok) {
         setFormState("success");
         setName(""); setEmail(""); setMessage("");
+      } else if (res.status === 503) {
+        setFormState("offline");
       } else {
         setFormState("error");
       }
@@ -135,6 +137,30 @@ export default function Contact() {
                   className="mt-2 text-accent text-sm hover:underline"
                 >
                   Send another message
+                </button>
+              </div>
+            ) : formState === "offline" ? (
+              <div className="flex flex-col items-center justify-center py-10 gap-4 text-center">
+                <div className="w-14 h-14 rounded-full bg-sky-500/15 flex items-center justify-center text-accent">
+                  <FiMail size={24} />
+                </div>
+                <h3 className="text-white font-bold text-lg">Email me directly</h3>
+                <p className="text-slate-400 text-sm">
+                  The form is not connected to a mail service right now. Write to me
+                  and it reaches the same inbox.
+                </p>
+                <a
+                  href="mailto:ahmedalwekil467@gmail.com?subject=Portfolio%20contact"
+                  className="mt-1 inline-flex items-center gap-2 py-3 px-5 rounded-xl bg-white text-black font-semibold text-sm hover:bg-slate-100 transition-all"
+                >
+                  <FiMail size={15} />
+                  ahmedalwekil467@gmail.com
+                </a>
+                <button
+                  onClick={() => setFormState("idle")}
+                  className="mt-1 text-accent text-sm hover:underline"
+                >
+                  Try the form again
                 </button>
               </div>
             ) : (
